@@ -1,0 +1,1440 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #111;
+    -ms-overflow-style: none;
+    position: relative;
+    z-index: 1;
+}
+header{
+    /* position: fixed; */
+    width: 100%;
+    z-index: 99;
+    position: relative;
+}
+nav{
+    padding-top: 1rem;
+    border-bottom: 0.5px solid #ffff;
+    position: relative;
+    z-index: 99;
+}
+
+.nav-container{
+    align-items: center;
+    display: flex;
+    padding-right: 0 1rem;
+    position: relative;
+    z-index: 99;
+}
+
+.menu{
+    align-items: center;
+    position: relative;
+    display: flex;
+    gap: 2rem;
+    margin-right: 10rem;
+    z-index: 100;
+}
+.menu li{
+    white-space: nowrap;
+    margin-right: 2rem;
+    list-style: none;
+    position: relative;
+}
+.menu > li > a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    position: relative;
+    z-index: 101;
+}
+
+.menu > li >a:hover {
+   color: #66ff00;
+}
+
+.down{
+    background-color: #373737;
+    opacity: 0;
+    visibility: hidden;
+    border-top: 3px solid #66ff00;
+    position: absolute;
+    margin-top: 0.85rem;
+    padding: 0.75rem 1rem;
+    transition:.5s ease;
+    z-index: 300;
+}
+.down li{
+    margin-bottom: 10px;
+    position: relative;
+    transition: .3s ease;
+}
+.down li::before{
+    content: '';
+    position: absolute;
+    margin-top: .60rem;
+    width: 0;
+    height: 5px;
+    transition: trasnform .3s ease;
+    background-color: #99ff00;
+    left: -1rem;
+}
+.down li:hover{
+    pointer-events: visibleFill;
+    transform: translateX(5px);
+}
+.down li:hover::before{
+    width: 1rem;
+}
+
+.down li  a{
+    white-space: nowrap;
+    padding: 8px 0;
+    font-size: 20px;
+    padding: 2px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.service:hover .down,
+.service:focus .down{
+    opacity: 1;
+    visibility: visible;
+}
+.project-menu:hover .down{
+    opacity: 1;
+    visibility: visible;
+}
+.blog:hover .down{
+    opacity: 1;
+    visibility: visible;
+}
+.page:hover .down{
+    opacity: 1;
+    visibility: visible;
+}
+
+.nav-icon{
+    margin-left: -2rem;
+    padding: 0 1rem;
+    display: flex;
+    gap: 2rem;
+    overflow: hidden;
+    width: fit-content;
+    justify-content: space-between;
+    position: relative;
+    z-index: 120;
+}
+.icon{
+    position: relative;
+    z-index: 121;
+}
+.icon i{
+    color: #111;
+    font-size: 25px;
+    width: 120%;
+    height: 100%;
+    align-items: center;
+    display: flex;
+    padding: 8px;
+    justify-content: space-between;
+    border-radius: 50%;
+    background-color: #7ecd00;
+    position: relative;
+    z-index: 121;
+}
+.icon i:hover{
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px #7ce200;
+}
+.ham-menu{
+    background-color: #fff;
+    display: flex;
+    gap: 5px;
+    padding: 1rem;
+    border-radius: 100%;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 121;
+}
+.ham-menu:hover{
+    background-color: #67cd00;
+    box-shadow:0px 0px 10px #fff;
+    color: #fff;
+}
+.ham-box{
+    align-items: center;
+    width: 1rem;
+    height: 3px;
+    align-items: center;
+    background-color: #000;
+}
+
+.sign-container{
+    z-index: 1000;
+    display: none;
+    top: 0;
+    padding-left: 1rem;
+    position: absolute;
+    background-color: rgb(54, 54, 54);
+    right: 0;
+    width: 400px;
+    border: 2px solid #7ecd00;
+    transition: .5s ease;
+}
+.logo-sign{
+    margin-top: 1rem;
+    display: flex;
+    padding: 0 1rem ;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1001;
+}
+.logo-sign img{
+    width: 80%;
+}
+.logo-sign button{
+    padding: .80rem;
+    background-color: #8ccd00;
+    color: #fff;
+    border: none;
+    border-radius: 100%;
+    font-size: 18px;
+    color: #111;
+    position: relative;
+    z-index: 1001;
+}
+.sign-container p{
+    font-size: 18px;
+    padding-right:  1rem;
+    color: #fff;
+    margin-top: 2rem;
+    position: relative;
+    z-index: 1001;
+}
+.sing-contact {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    z-index: 1001;
+}
+.sing-contact h1{
+    color: #8ccd00;
+}
+.sing-contact a{
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.btn{
+    position: relative;
+    padding: 1rem 8rem;
+    background-color: #8ccd00;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    color: #111;
+    margin-top: 2rem;
+    z-index: 1;
+}
+.btn::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    background-color: #fff;
+    transition: .3s ease;
+    transform-origin: center;
+    transform: scaleX(0);
+}
+.btn:hover::before{
+    transform: scaleX(1);
+}
+.contact-icon{
+    display: flex;
+    gap: 1rem;
+    padding: 2rem 0;
+    margin: auto;
+    position: relative;
+    z-index: 1001;
+}
+.contact-icon a{
+    position: relative;
+    z-index: 1001;
+}
+.contact-icon a i{
+    color: #ffffff;
+    font-size: 18px;
+    padding: .75rem;
+    width: 100%;
+    border-radius: 100%;
+    background-color:transparent;
+    border: 1px solid #fff;
+    position: relative;
+    z-index: 1001;
+}
+.contact-icon a i:hover{
+    background-color: #a6ff00;
+    color: #000;
+    border: 1px solid transparent;
+    box-shadow: 0px 0px 10px #fff;
+}
+
+.search-box{
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 1rem;
+    z-index: 1100;
+    text-align: center;
+    align-items: center;
+    background-color: #303030;
+}
+
+.icon-search{
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    font-size: 35px;
+    color: #7ce200;
+    z-index: 1101;
+}
+.search-text{
+    position: absolute;
+    align-items: center;
+    top: 50%;
+    z-index: 1101;
+    font-size: 35px;
+    left: 30%;
+    width: 500px;
+    border-bottom: 2px solid #5fdb00;
+    padding-bottom:1rem;
+}
+.search-text h4{
+    color: #67cd00;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* reveal */
+.reveal{
+    opacity: 0;
+    transition:all .9s ease;
+}
+.from-left{
+    transform: translateX(-100%);
+}
+.from-right{
+    transform: translateX(-100%);
+}
+.from-top{
+    transform: translateY(-100%);
+}
+.from-bottom{
+    transform: translateY(100%);
+}
+.reveal.active{
+    opacity: 1;
+    transform: translate( 0, 0);
+}
+
+/* reveal */
+
+.autoShow{
+    animation: tex-appear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+@keyframes tex-appear{
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+       opacity: 1;
+       transform: translateY(0);
+    }
+}
+
+.fadeUp{
+    animation: fadeUp both;
+    animation-timeline: view();
+}
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(10px) scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.cursor {
+    width: 50px;
+    position: relative;
+    height: 50px;
+    border: 1px solid #50f802;
+    border-radius: 50%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: transform 0.08s ease-out;
+    z-index: 2000;
+}
+
+.cursor-1{
+    width: 8px;
+    height: 8px;
+    text-align: center;
+    align-items: center;
+    top: 40%;
+    left: 40%;
+    position: absolute;
+    border-radius: 50%;
+    background-color: #aeff00;
+    box-shadow: 0px 0px 10px #99ff00;
+    border: 2px solid #7ecd00;
+    z-index: 2001;
+}
+
+main{
+    position: relative;
+    padding: 5rem 0;
+    z-index: 1;
+}
+.content{
+    margin-top: 5rem;
+    padding: 0 3rem;
+    position: relative;
+    z-index: 2;
+}
+.content h1{
+    color: #fff;
+    font-size: 5rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.content h1 strong{
+    color: #9dff00;
+}
+.text-spin{
+    display: flex;
+    position: relative;
+    z-index: 2;
+}.text-spin p{
+    margin-top: 2rem;
+    color: #fff;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 800px;
+}
+
+.circle-btn{
+position:relative;
+width:160px;
+height:160px;
+z-index: 2;
+}
+
+.circle-text{
+width:100%;
+height:100%;
+fill:white;
+font-size:12px;
+letter-spacing:3px;
+animation:spin 8s linear infinite;
+}
+
+.arrow-box{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    z-index: 3;
+}
+.center-arrow{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:50px;
+height:50px;
+background:#ccff00;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+z-index: 4;
+}
+.center-arrow:hover{
+    box-shadow: 0px 0px 20px #a6ff00;
+}
+
+.circle-btn::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+border:2px solid white;
+border-radius:50%;
+z-index: 1;
+}
+
+textpath{
+    font-size: 25px;
+}
+@keyframes spin{
+from{
+transform:rotate(0deg);
+}
+to{
+transform:rotate(360deg);
+}
+}
+
+.rate-container{
+    position: relative;
+    padding: 3rem;
+    margin-top: 2rem;
+    z-index: 2;
+}
+
+.rate-container video{
+    width: 100%;
+    height: 20%;
+    position: relative;
+    z-index: 1;
+}
+.rate-text{
+    position: absolute;
+    bottom: 2rem;
+    left: 0;
+    width: 93%;
+    margin: 0 3rem;
+    background-color: #b3ff00;
+    display: flex;
+    padding: 2rem 1rem;
+    justify-content:space-around;
+    animation: fadup 1.75s ease-in-out infinite alternate-reverse;
+    z-index: 5;
+}
+@keyframes fadup{
+    from{
+        transform: translateY(20%);
+    }
+    to{
+        transform: translateY(0%);
+    }
+}
+
+.rate h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #000000;
+    font-size: 50px;
+}
+.rate h1 strong{
+    color: #000000;
+    font-size: 60px;
+}
+.rate p{
+    margin-top: 1rem;
+    color: #000000;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.client{
+    padding: 3rem;
+    position: relative;
+    z-index: 2;
+}
+.client-title h1{
+    color:#8cff00;
+    font-size:20px;
+    margin-bottom:2rem;
+    font-family:'Courier New', Courier, monospace;
+}
+
+/* container */
+.client-logo{
+    scrollbar-width: none;
+    display:flex;
+    gap:2rem;
+    overflow:hidden;
+    white-space:nowrap;
+    position: relative;
+    z-index: 2;
+}
+
+/* images */
+.client-logo img{
+    height:60px;
+    flex-shrink:0;
+    position: relative;
+    z-index: 2;
+}
+
+/* animation */
+.client-logo{
+    animation:slide 30s linear infinite;
+}
+
+.about{
+    padding: 2rem 0;
+    margin-top: 5rem;
+    background-color: #181818;
+    position: relative;
+    z-index: 2;
+}
+.about-us{
+    padding: 0 3rem;
+    position: relative;
+    z-index: 2;
+}
+.about-title{
+    align-items: center;
+    display: flex;
+    gap: 5rem;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.left-title p{
+    color: #7ce200;
+    font-size: 15px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.left-title h2{
+    margin-top: 2rem;
+    color: #fff;
+    font-size: 35px;
+    width: 600px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.left-title h2 strong{
+    color: #7ce200;
+}
+.right-title p{
+    color: #fff;
+    font-size: 20px;
+    width: 450px;
+    font-weight: 500;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.about-content{
+    display: flex;
+    gap: 5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.left-title-box{
+    overflow: hidden;
+    position: absolute;
+    background-color: #90cd00;
+    padding: 1rem;
+    border-radius: 15px;
+    display: flex;
+    margin-top: 26rem;
+    flex-direction: column;
+    z-index: 10;
+}
+.left-title-box h1{
+    padding: 0 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}.text{
+    padding: 0 1rem;
+    margin-top: 2rem;
+    display: flex;
+}
+.text span{
+    bottom: 0;
+    color: #000000;
+    font-size: 15px;
+    padding-right:1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.text p{
+    color: #fff;
+    font-size: 18px;
+    width: 50px;
+    top: 50%;
+    height: 50px;
+    background-color: #000;
+    font-weight: 500;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.arrow1{
+    background-color: #111;
+    width: 50px;
+    position: relative;
+    height: 50px;
+    border-radius: 50%;
+}
+.center-arrow1{
+    top: 10%;
+    left: 25%;
+    position: absolute;
+    color: #fff;
+    font-size:30px;
+    font-weight: 900;
+}
+.left-img{
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 50%;
+    position: relative;
+    z-index: 2;
+}
+.img-1{
+    border-radius: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.right-title-box{
+    justify-content: flex-start;
+    margin-top: 1rem;
+    right: 0;
+    padding: 1rem;
+    width: 60%;
+    position: relative;
+    z-index: 2;
+}
+.item{
+    display: flex;
+    margin-bottom: 90px;
+    gap: 25px;
+    position: relative;
+    z-index: 2;
+}
+.right-title-box::before{
+    content: "";
+    position: absolute;
+    left: 35px;
+    top: 2rem;
+    width: 3px;
+    height: 80%;
+    background-color: #b8f500;
+    z-index: 1;
+}
+.star{
+    margin-left: 5px;
+    width: 100%;
+    height: 100%;
+}
+.icon-about{
+    max-width: 80px;
+    width: 100px;
+    height: 50px;
+    background-color: #aeff00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    z-index: 3;
+}
+.about-info h3{
+   font-size: 30px;
+   color: #fff;
+}
+.about-info p{
+    margin-top: 1rem;
+    color: #fff;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* service */
+.services{
+    padding: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+.service-title{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.ser-title span{
+    margin-bottom: 1rem;
+    color: #7ce200;
+    font-size: 20px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+}
+.ser-title h1{
+    margin-top: 1rem;
+    font-size: 40px;
+    color: #ffff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.ser-title h1 strong{
+    color: #7ce200;
+}
+
+.ser-btn button{
+    margin-bottom: 2rem;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    border: none;
+    position: relative;
+    z-index: 1;
+    font-size: 18px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    background-color: #67cd00;
+}
+.ser-btn button::before{
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform: scale(0);
+    transition: .3s ease;
+    transform-origin: center;
+    z-index: -1;
+    color: #67cd00;
+    position: absolute;
+    border-radius: 25px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px #91ff00;
+}
+.ser-btn button:hover::before{
+    transform: scale(1);
+}
+
+.service-content{
+    display: flex;
+    gap: 1px;
+    position: relative;
+    z-index: 2;
+}
+.service-content-box{
+    margin-top: 2rem;
+    border: 1px solid transparent;
+    padding-top: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    transition: .3s ease;
+    position: relative;
+    z-index: 2;
+
+}
+.service-content-box::before{
+    content: "";
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #222;
+    transform: scale(0);
+    transition: .3s ease;
+    transform-origin: top;
+    z-index: -1;
+}
+
+.service-content-box:hover::before{
+    transform: scale(1.1);
+    border: 1px solid #66ff00;
+}
+.service-content-box img{
+    text-align: center;
+    align-items: center;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+    width: 30%;
+}
+.service-content-box h2{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    color: #67cd00;
+}
+.service-content-box p{
+    margin-top: 1rem;
+    color: #e1e1e1;
+    font-size: 18px;
+
+}
+
+.s-box-footer{
+    display: flex;
+    margin-top: 5rem;
+    justify-content: space-between;
+    position: relative;
+    z-index: 3;
+}
+.s-box-footer span {
+    background-color: #8cff00;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    text-align: center;
+    transition: .2s ease;
+    position: relative;
+    z-index: 3;
+}
+.s-box-footer span:hover{
+    background-color: #fff;
+}
+.s-box-footer span i{
+    top: 50%;
+    left: 50%;
+    margin-top: 1rem;
+}
+.L-btn button{
+    padding: .75rem 2rem;
+    font-size: 15px;
+    border: none;
+    position: relative;
+    background-color: #ffffff;
+    z-index: 1;
+    border-radius: 25px;
+    overflow: hidden;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.L-btn button::before{
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 25px;
+    transform: scale(0);
+    transition: .3s ease;
+    transform-origin: center;
+    background-color: #99ff00;
+    box-shadow: 0px 0px 10px #ffffff;
+}
+.L-btn button:hover::before{
+    transform: scale(1.1);
+}
+
+/* work */
+
+.work{
+    padding: 3rem;
+    margin-top: 3rem;
+    position: relative;
+    z-index: 2;
+}
+.work-box-container{
+    margin-top: 3rem;
+    display: flex;
+    gap: 0;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+}
+.work-box{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.work-title{
+    border: 1px solid #262626;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    z-index: 2;
+}
+.work-title p{
+    color: #8ccd00;
+    font-size: 20px;
+    padding: .75rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.work-title h1{
+    font-size: 25px;
+    font-weight: 900;
+    padding: 1rem;
+    color: #d1d1d1;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.work-des{
+  border-bottom: 1px solid #353535;
+  border-top: 1px solid #3b3b3b;
+  padding-left:1rem ;
+  position: relative;
+  z-index: 2;
+}
+.work-des p{
+    color: #c6c6c6;
+    font-size: 20px;
+    margin-top:2rem;
+    align-items: center;
+}
+.work-btn{
+    background-color: transparent;
+    border: 1px solid #fff;
+    width: 150px;
+    height: 150px;
+    position: relative;
+    border-radius: 50%;
+    transition: .3s ease;
+    z-index: 2;
+}
+.work-btn:hover{
+    background-color: #8ccd00;
+    border: 1px solid transparent;
+}
+.work-btn:hover i{
+    color: #111;
+}.work-btn:hover span{
+    color: #111;
+}
+
+.work-btn i{
+    position: absolute;
+    top: 22%;
+    left: 36%;
+    font-size: 45px;
+    color: #fff;
+    font-weight: 900;
+    z-index: 3;
+}
+.work-btn span{
+    position: absolute;
+    top: 60%;
+    left: 20%;
+    font-size: 18px;
+    font-weight: 800;
+    white-space: nowrap;
+    color:#fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    z-index: 3;
+}
+.member{
+    padding: 3rem;
+    position: relative;
+    z-index: 2;
+}
+.member-container{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+}
+.member-title{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 3rem;
+    position: relative;
+    z-index: 2;
+}
+.member-title p{
+    color: #7ecd00;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+
+}
+.member-title h1{
+    font-size: 30px;
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+}
+
+.member-content{
+    display: flex;
+    margin: 1rem;
+    position: relative;
+    z-index: 2;
+}
+.member-content-container{
+    display: flex;
+    position: relative;
+    z-index: 2;
+}
+.member-content img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   position: relative;
+   z-index: 1;
+}
+.member-info{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 1rem 3rem;
+    border-radius: 5px;
+    background-color: #2f2f2f;
+    border-bottom: 5px solid #90cd00;
+    z-index: 5;
+}
+.member-info h2{
+    color: #fff;
+    white-space: nowrap;
+}
+.member-info span{
+    color: #fff;
+}
+.member-content:hover .member-info{
+    background-color: #7ecd00;
+}
+.member-contact{
+    transition: opacity 0.3s ease , transform 0.3s ease;
+    transform: translateX(10);
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: .75rem;
+    z-index: 10;
+    right: 0;
+    top: 20px;
+    padding: 1rem 8px;
+    background-color: #ffffff;
+    border: 1px solid #000;
+}
+
+.member-content:hover .member-contact{
+   opacity: 1;
+   transform: translateX(-10px);
+}
+.member-contact i{
+    font-size: 25px;
+    color: #000;
+    padding: 2px;
+    border: 1px solid #ababab;
+    position: relative;
+    z-index: 11;
+}
+.member-contact i:hover{
+    background-color: #7ecd00;
+    border: 1px solid transparent;
+}
+
+.blogs{
+    padding: 3rem;
+    position: relative;
+    z-index: 2;
+}
+.blog-title{
+    padding-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.left-items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.left-items p{
+    color: #7ecd00;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+}
+.left-items h2{
+    font-size: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+    color: #fff;
+    margin-top: 8px;
+}
+
+.right-items button{
+    padding: .57rem 2rem;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #000000;
+    background-color: #7ce200;
+    border-radius: 25px;
+    border:2px solid transparent;
+    position: relative;
+    z-index: 2;
+}
+.right-items button:hover{
+    background-color: #e0e0e0;
+    color: #000000;
+    border: 2px solid #8ccd00;
+}
+
+.blog-content-container{
+    display: flex;
+    gap: 2rem;
+    padding-bottom: 3rem;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.blog-content {
+    width: 400px;
+    overflow: hidden;
+    position: relative;
+    padding-bottom:8px;
+    background-color: #222;
+    z-index: 2;
+}
+.blog-content img{
+    width: 100%;
+    overflow: hidden;
+    height: auto;
+    object-fit: cover;
+}
+
+.blog-des{
+    padding: 1rem;
+    margin-top: 1rem;
+    position: relative;
+    z-index: 3;
+}
+.blog-des p{
+    color: #fff
+}
+.blog-des h1{
+    color: #fff;
+    font-size: 25px;
+    margin-top: 5px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+}
+.bottom-blog{
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 3;
+    
+}
+.bottom-blog p{
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.bottom-blog button{
+    padding: 10px 1rem;
+    color: #000;
+    background-color: #5e9800;
+    border: none;
+    position: relative;
+    z-index: 3;
+}
+.bottom-blog button:hover{
+    background-color: #aeff00;
+    box-shadow: 0px 0px 10px #7ecd00;
+}
+.img-slide{
+    position: absolute;
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: opacity 0.3s ease, transform 0.5s ease;
+    z-index: 2;
+}
+.blog-content:hover .img-slide{
+    transform: translateX(0%);
+    opacity: 1;
+}
+
+footer{
+    padding: 3rem;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-content{
+    padding-bottom:3rem;
+    position: relative;
+    z-index: 2;
+}
+.footer-title{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+.footer-title h1{
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.footer-title button{
+    padding: .75rem 2rem;
+    border-radius: 25px;
+    border: none;
+    background-color: #8ccd00;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    position: relative;
+    z-index: 2;
+}
+.footer-info{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    position: relative;
+    z-index: 2;
+}
+.footer-contact{
+    width: 500px;
+    position: relative;
+    z-index: 2;
+}
+.footer-contact img{
+    width: 100%;
+}
+.footer-contact span{
+    color: #ebebeb;
+    font-size: 15px ;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 400;
+}
+.footer-icon {
+    margin-top: 1rem;
+    display: flex;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+}
+.footer-icon i{
+    font-size: 25px;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #72b800;
+    position: relative;
+    z-index: 2;
+}
+.footer-icon i:hover{
+    background-color: #5fdb00;
+    color: #000000;
+    box-shadow: 0px 0px 5px #75ff0b;
+}
+.footer-menu{
+    display: flex;
+    width: 400px;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+}
+.footer-menu h2{
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+    color: #fff;
+}
+.footer-menu-box{
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+}
+.footer-menu-box a{
+    color: #e6e6e6;
+    text-decoration: none;
+    font-size: 18px;
+    width: fit-content;
+    padding: 0 1rem;
+    transition: 0.3s;
+    transform: translateX(-10px);
+    border-bottom: 2px solid transparent;
+    position: relative;
+    z-index: 2;
+}
+.footer-menu-box a:hover{
+    transform: translateX(10px);
+    background-color: #353535;
+    border-bottom: 2px solid #72b800;
+}
+.footer-office{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+    z-index: 2;
+}
+.footer-office h2{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.office-text{
+    margin-top: 1rem;
+    position: relative;
+    z-index: 2;
+}
+.office-text p,
+.office-text span,
+.office-text form{
+    color:#dcdcdc;
+    margin-bottom: 5px;
+}
+.office-text form{
+    margin-top: 1rem;
+}
+.footer-descript{
+    position: relative;
+    z-index: 2;
+}
+.footer-descript h2{
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 900;
+}
+.footer-descript input{
+    color: #fff;
+    padding: 8px 1rem;
+    border-radius: 25px;
+    border: none;
+    position: relative;
+    z-index: 2;
+
+}
+.footer-descript button{
+    margin-top: 2rem;
+    text-align: center;
+    padding: .50rem 1rem;
+    border-radius: 25px;
+    border: 2px solid transparent;
+    background-color: #7ecd00;
+    position: relative;
+    z-index: 2;
+}
+.footer-descript button:hover{
+    background-color: transparent;
+    border: 2px solid #7ce200;
+    color: #fff;
+}
